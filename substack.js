@@ -2,6 +2,14 @@
 // Do not edit by hand; run scripts/update_substack_feed.py.
 window.SUBSTACK_POSTS = [
   {
+    "title": "Eighty-Five Years After Pearl Harbor China Blocks Tarawa Marines From Coming Home",
+    "date": "2026-12-08T05:14:18Z",
+    "author": "Cleo Paskal",
+    "description": "The Marines who fought - and died - on Tarawa are sacrificing their bodies a second time as another aggressive, expansionist Asian power takes over the Pacific.",
+    "thumbnail": "https://substackcdn.com/image/fetch/$s_!akkY!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F28d26f78-38b0-459d-8b38-db13a2271365_480x347.png",
+    "url": "https://cleopaskal.substack.com/p/eighty-five-years-after-pearl-harbor"
+  },
+  {
     "title": "Beijing Watches As 13,000 Americans Vote In Strategically Crucial Election",
     "date": "2026-11-18T23:24:22Z",
     "author": "Cleo Paskal",
