@@ -2,6 +2,14 @@
 // Do not edit by hand; run scripts/update_substack_feed.py.
 window.SUBSTACK_POSTS = [
   {
+    "title": "And Now for Something Completely Different: Iceland’s Yuletide Lads",
+    "date": "2026-12-26T02:27:45Z",
+    "author": "Cleo Paskal",
+    "description": "The world is a wonder-filled place. Time to balance the scroll of doom with visits to places of beauty, goodness and genial oddness. First stop, Iceland.",
+    "thumbnail": "https://substackcdn.com/image/fetch/$s_!YK__!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1fcf38c1-196e-4c71-af3e-0e5cd72131b1_2000x1397.jpeg",
+    "url": "https://cleopaskal.substack.com/p/and-now-for-something-completely"
+  },
+  {
     "title": "Eighty-Five Years After Pearl Harbor China Blocks Tarawa Marines From Coming Home",
     "date": "2026-12-08T05:14:18Z",
     "author": "Cleo Paskal",
@@ -38,7 +46,7 @@ window.SUBSTACK_POSTS = [
     "date": "2026-08-31T08:35:48Z",
     "author": "Cleo Paskal",
     "description": "At an event in Fiji, a top Chinese official made a direct threat of ‘retaliation’ against President Whipps if he didn’t disinvite Taiwan from the Pacific Islands Forum leaders meeting",
-    "thumbnail": "https://substackcdn.com/image/fetch/$s_!NL7p!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F904a0b08-4dfb-41dc-a894-9b50e71277a9_1512x288.jpeg",
+    "thumbnail": "https://substackcdn.com/image/fetch/$s_!4l9Z!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F39ed0cad-66a4-446e-b0ea-f1721a199f01_1152x1152.png",
     "url": "https://cleopaskal.substack.com/p/top-chinese-official-threatens-president"
   },
   {
@@ -62,7 +70,7 @@ window.SUBSTACK_POSTS = [
     "date": "2026-08-14T15:46:13Z",
     "author": "Cleo Paskal",
     "description": "Beijing Determined to Punish Palau for Its Relationship with Taiwan",
-    "thumbnail": "https://substackcdn.com/image/fetch/$s_!NL7p!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F904a0b08-4dfb-41dc-a894-9b50e71277a9_1512x288.jpeg",
+    "thumbnail": "https://substackcdn.com/image/fetch/$s_!4l9Z!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F39ed0cad-66a4-446e-b0ea-f1721a199f01_1152x1152.png",
     "url": "https://cleopaskal.substack.com/p/china-ramping-up-efforts-to-disrupt"
   }
 ];
